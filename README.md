@@ -280,5 +280,7 @@ PA3, PA4, PA7, PA22, PA24, PA25, PA28, PA31, PB17, PB18, PB19, PB20 and PB24 are
 ## Author
 
 Huzefa Shaikh
+
 Electronics Engineer
+
 [LinkedIn](www.linkedin.com/in/huzefa-shaikh-34881a290)
