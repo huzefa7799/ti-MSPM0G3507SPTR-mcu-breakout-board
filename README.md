@@ -277,6 +277,8 @@ PA3, PA4, PA7, PA22, PA24, PA25, PA28, PA31, PB17, PB18, PB19, PB20 and PB24 are
 - [MSPM0G350x Mixed-Signal Microcontrollers With CAN-FD Interface (SLASEX6C)](https://www.ti.com/product/MSPM0G3507)
 - [SN65HVD230, SN65HVD231, SN65HVD232 3.3-V CAN Bus Transceivers (SLOS346O)](https://www.ti.com/product/SN65HVD230)
 
-## License
+## Author
 
-Add your preferred license here (for example MIT for software, CERN-OHL-P for hardware).
+Huzefa Shaikh
+Electronics Engineer
+[LinkedIn](www.linkedin.com/in/huzefa-shaikh-34881a290)
