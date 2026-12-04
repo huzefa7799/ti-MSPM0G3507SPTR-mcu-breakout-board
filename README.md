@@ -4,7 +4,7 @@ A compact 2-layer development board built around the **Texas Instruments MSPM0G3
 
 Designed in **KiCad 10**.
 
-<img src="https://github.com/huzefa7799/ti-MSPM0G3507SPTR-mcu-breakout-board/blob/main/photos/3-pcb.png" alt="Description" width="300">
+<img src="https://github.com/huzefa7799/ti-MSPM0G3507SPTR-mcu-breakout-board/blob/main/photos/3-pcb.png" alt="PCB" width="1000">
 
 
 ---
