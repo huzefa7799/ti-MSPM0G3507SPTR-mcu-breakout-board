@@ -267,7 +267,7 @@ PA3, PA4, PA7, PA22, PA24, PA25, PA28, PA31, PB17, PB18, PB19, PB20 and PB24 are
 - 2-layer board, 1.6 mm thickness, with a solid GND pour on the bottom copper layer
 - Board outline 66.75 mm × 32.75 mm, with four M3 mounting holes in the corners
 - Design-rule minimums: 0.152 mm track width, 0.152 mm clearance, 0.6 mm via diameter with 0.3 mm drill, 0.5 mm copper-to-edge clearance
-- Power tracks are 0.5 mm; signal tracks are 0.2 mm to 0.3 mm
+- Power tracks are 0.3 mm to 0.5 mm; signal tracks are 0.2 mm to 0.3 mm
 - Fiducials are placed for pick-and-place assembly
 
 ---
