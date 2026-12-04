@@ -4,15 +4,6 @@ A compact 2-layer development board built around the **Texas Instruments MSPM0G3
 
 Designed in **KiCad 10**.
 
-| | |
-|---|---|
-| **Author** | Huzefa Shaikh |
-| **Revision** | 1 |
-| **Schematic date** | 2026-11-06 |
-| **Board size** | 66.75 mm × 32.75 mm |
-| **Layers** | 2 (F.Cu / B.Cu), 1.6 mm FR4, GND pour on the bottom layer |
-| **Mounting** | 4 × M3 holes (3.2 mm), 3 fiducials |
-
 ---
 
 ## Features
